@@ -1,0 +1,22 @@
+[package]
+name = "cssh-gateway"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+axum = { version = "0.8.9", features = ["ws"] }
+base64 = "0.22.1"
+cssh-protocol = { version = "0.1.0", path = "../protocol" }
+futures-util = "0.3.34"
+getrandom = "0.4.4"
+glob = "0.3.4"
+russh = "0.67.1"
+russh-sftp = "4.0.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokio = { version = "1.55.0", features = ["full"] }
+tokio-util = { version = "0.7.20", features = ["io"] }
+tower-http = { version = "0.7.1", features = ["fs"] }
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
